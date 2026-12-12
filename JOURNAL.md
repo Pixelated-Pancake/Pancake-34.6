@@ -1,0 +1,48 @@
+# Pancake V1
+
+## Resources I used
+- [Keeb](https://keeb.hackclub.com/)
+- [Hackpad](https://hackpad.hackclub.com/)
+- [Split Keyboard (Fabricate)](https://fabricate.hackclub.com/docs/guides-split-keyboard)
+
+## 11 / 12 / 2026
+- Started this!! Created the schematic
+- Learnt how to organise the schematic and like draw boxes around everything lol.
+- For now, I'm using the Raspberry Pi Pico as the microcontroller, and a 10x4 matrix with 35 keys <br><br>
+<img src="Pictures/Schematic01.png" width="60%"> <br>
+
+- My dumbass accidentally selected the RP2040 instead of the Pi Pico T_T changed it without too many problems
+- Making schematics is kinda fun ngl. I'm thinking of making this project every few months / once a year (since I'll probably finish this nearing 2027) so I can see how much I've improved.
+- I changed some stuff, and added a rotary encoder and an OLED screen. <br><br>
+<img src="Pictures/Schematic02.png" width="60%">
+
+- I'm not tooooo happy with the layout so prob gonna add some of the following stuff
+    - Stabilizers
+    - Mounting holes
+    - Better layout cuz this isnt too good.
+
+
+## 12 / 12 / 2026
+- Added stabilizers and mounting holes <br><br>
+<img src="Pictures/Schematic_Stabilizers&MountingHoles.png" width="40%">
+
+- Updated the switch matrix - removed some keys to make existing ones bigger <br><br>
+<img src="Pictures/SwitchMatrix.png" width="60%">
+
+- The text is just the keys that are big and need a stabilizer.
+- Assigned Footprints (had to reupload the OLED footprint)
+- Probably gonna keep improving on the schematic, mainly the switch matrix cuz rn I'm just winging it
+- PCB design gonna take a while cuz its super repetitive lol 
+- Bottom row of keys on KiCad's PCB editor: (gotta finish adding the diodes)<br><br>
+<img src="Pictures/BottomRowPCB.png"><br>
+
+- This took me like 10 mins cuz I gotta find the appropriate uh switches so the routing is easy where I can just draw a straight-line trace
+
+- First row DONE. Idk if there's a better way to do this but wow this is slow- only uh 4 more (bigger) rows to go :p<br><br>
+<img src="Pictures/BottomRowPCBCompleted.png"><br>
+
+- It's getting late so I'm not gonna finish the routing today, I'll finish it as soon as I can. Here's my progress tho! <br><br>
+<img src="Pictures/HalfDoneRouting.png"><br>
+
+- I'm enjoying hardware a lot, its super fun! Routing PCB's is a skill I need to master, cuz rn mine dont look the best, buuut its not too big of a problem so it should be fine. I also need to become more efficient with KiCad omg..
+- I might have to ditch the OLED cuz I cant seem to fit it in without REALLY squeezing it in. Gotta reconsider that.
