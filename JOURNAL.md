@@ -46,3 +46,13 @@
 
 - I'm enjoying hardware a lot, its super fun! Routing PCB's is a skill I need to master, cuz rn mine dont look the best, buuut its not too big of a problem so it should be fine. I also need to become more efficient with KiCad omg..
 - I might have to ditch the OLED cuz I cant seem to fit it in without REALLY squeezing it in. Gotta reconsider that.
+
+## 13 / 12 / 2026
+- Finished routing the PCB + added a boundary! (edge cuts)<br><br>
+<img src="Pictures/PCBCompleted.png"><br>
+
+- Needa work on the routing maybe, but looks good. 
+- Gonna start working on the cage soon
+- Ran the DRC and there was one error, the ground fill didnt touch a pin on the pico so had to use a via to connect it to another pin
+- i just realized my traces were too thin. So I'm gonna have to do it again UAGESBGXFLKSBN HELP
+- Also gotta decide if I wanna put the diodes on the top of the PCB or on the bottom
