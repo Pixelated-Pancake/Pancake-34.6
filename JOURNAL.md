@@ -4,6 +4,7 @@
 - [Keeb](https://keeb.hackclub.com/)
 - [Hackpad](https://hackpad.hackclub.com/)
 - [Split Keyboard (Fabricate)](https://fabricate.hackclub.com/docs/guides-split-keyboard)
+- [FCSTD to STEP converter](https://www.innerscene.com/tools/fcstd-to-step)
 
 ## 11 / 12 / 2026
 - Started this!! Created the schematic
@@ -56,3 +57,22 @@
 - Ran the DRC and there was one error, the ground fill didnt touch a pin on the pico so had to use a via to connect it to another pin
 - i just realized my traces were too thin. So I'm gonna have to do it again UAGESBGXFLKSBN HELP
 - Also gotta decide if I wanna put the diodes on the top of the PCB or on the bottom
+
+## 14 / 12 / 2026
+- Added 3D Models for the keys
+- Thickened GND traces to 0.5mm (might have to go thicker buut I alr have a GND net so not too necessary)
+- Tried adding silkscreen but I'm facing some issues so gotta fix that up net time
+- PCB's almost done. Silkscreen then ready for rendering on Blender :> YIPPEEE
+- Update: Silkscreen fixed - just some issues in the properties tab.
+- I also added some cool silkscreen art: <br><br>
+<img src="Pictures/SilkscreenartPCB.png"><br>
+
+- Fun fact: See the flipped sticker (cuz it's on the back of the PCB)? It's this sticker here: <br><br>
+
+<img src="Pictures/OrpheusStickerWebsite.png" width="50%"><br>
+
+
+- Find stickers here: https://stickers.hackclub.com/catalog
+- Got some really cool renders of the PCB! Gotta learn lighting in blender tho :p<br><br>
+<img src="Pictures/PCBSilkscreenFRONT.png"><br><img src="Pictures/PCBSilkscreenBACK.png">
+
