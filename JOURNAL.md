@@ -1,10 +1,22 @@
 # Pancake V1
 
+## Project Information
+- **Total Time Tracked:**
+- **Cost:**
+- **Difficulty:**
+- **Version:**
+- **Notes:** 
+    - Date format is in DD / MM / YYYY
+
 ## Resources I used
 - [Keeb](https://keeb.hackclub.com/)
 - [Hackpad](https://hackpad.hackclub.com/)
 - [Split Keyboard (Fabricate)](https://fabricate.hackclub.com/docs/guides-split-keyboard)
 - [FCSTD to STEP converter](https://www.innerscene.com/tools/fcstd-to-step)
+- [URL to QR Code converter](https://www.qrcode-monkey.com/) -- This has no watermark!
+- [How to Design Mechanical Keyboard Plates and Cases by Joe Scotto](https://www.youtube.com/watch?v=7azQkSu0m_U)
+- [Keyboard Layout Tool](https://www.keyboard-layout-editor.com/)
+- [Plate Generator](http://builder.swillkb.com/) 
 
 ## 11 / 12 / 2026
 - Started this!! Created the schematic
@@ -76,3 +88,18 @@
 - Got some really cool renders of the PCB! Gotta learn lighting in blender tho :p<br><br>
 <img src="Pictures/PCBSilkscreenFRONT.png"><br><img src="Pictures/PCBSilkscreenBACK.png">
 
+
+## 15 / 12 / 2026
+- I had an idea-<BR><br>
+<img src="Pictures/QRPCB.png"><br>
+
+- So uh I added a QR code and a link on the back of my PCB, both direct you to this Github repository
+- Fun fact I actually measured it to make sure the QR code was scannable, since it's only 10x10mm (Anything bigger and it got clipped by some pins)<br><br>
+<img src="Pictures/QRMeasure.png"><br>
+
+- So I used a plate generator to make a plate for the keys, but it did not turn out too well. There are'nt any tolerances so that's an issue <br><br>
+<img src="Pictures/PlateonPCB.png"><br>
+
+- I need a plate generator that either can account for tolerances, or I gotta space the keys on my PCB perfectly, which I did to the best of my extent, but ig I gotta redo it if I cant gen a plate with tolerances added.
+- The plate generator also does not factor in the RPI Pico or the rotary encoder, so I'm going to have to edit the plate to add those sections myself, along with the case
+- Fun fact, I waited 15 mins for the damn step file to load in to Onshape 
