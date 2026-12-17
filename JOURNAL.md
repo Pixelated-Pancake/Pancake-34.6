@@ -103,3 +103,9 @@
 - I need a plate generator that either can account for tolerances, or I gotta space the keys on my PCB perfectly, which I did to the best of my extent, but ig I gotta redo it if I cant gen a plate with tolerances added.
 - The plate generator also does not factor in the RPI Pico or the rotary encoder, so I'm going to have to edit the plate to add those sections myself, along with the case
 - Fun fact, I waited 15 mins for the damn step file to load in to Onshape 
+
+
+## 17 / 12 / 2026
+- Fixed some errors on the PCB (A wire had a clearence issue) - Ran DRC successfully with no errors :>
+- Got the fabrication files and uploaded them to compare prices.
+- With shipping and customs, both Robu.in and JLCPCB have (expensive) prices of $35 for 5 boards- DANG THATS 7H OF WORK WOAH-
