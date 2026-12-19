@@ -132,3 +132,14 @@
 - However, this does invite a new problem-
 - I need to edit the sketch to allow for the housing of the rotary encoder too and the sketch keeps magnifying / shrinking whenever I try to set dimensions, but its a huge step up so I'm excited to design the case soon.
 - I also gotta get to work on the keycaps too!
+
+- Had some free time so I modelled the plate. It's a WIP and I'm calling this version V1. Decided to go for a gasket mount, but Idk if I'll use screws. I have a slide in place mechanism planned and I'll illustrate that when I model the case itself.
+- I only took measurements accurate to the nearest mm (for the size of the plate, not for the position between switches and switch hole size)
+- It was a pain to sketch out. I've added some pictures below of the measurements and extrudes. 
+- The plate, on the left, bottom, and top, has the same measure as the PCB. however, on the right, it's short by 30mm to provide room for the EC11 Rotary Encoder and the Pi Pico<br><br>
+![Plate](Pictures/PlateV1Sketch.png)<br>
+![Plate](Pictures/PlateV1.png)<br>
+- Since it's gonna be a bit structurally weak on the left, and pressing keys like enter or backspace mught cause some issues, I decided to add a 1x3.5mm divider sort of thing that can rest on the PCB. No idea if itll work so gotta ask around. Here's a pic of what I mean:<br><br>
+![Bend in Plate](Pictures/PlateV1Bend.png)<br>
+
+- I should also start thinking about the color scheme. I cant go too crazy with the colors cuz the chosen color must be available as a roll of filament for relatively cheap. I might just go with black and white/cream. I'm getting an A1 Mini from Atlantis so I might use that, but since it cant print the case size of about 230x90mm, I might use the Printing Legion since most printers can print upto 256mm^3.
