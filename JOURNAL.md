@@ -119,3 +119,7 @@
 - Might work on this tomorrow since its a holiday. I was only able to get in 12 minutes today :(
 
 ## 19 / 12 / 2026
+- Added the KiCad project files to Github (I did not use Github desktop for this project)
+- I really need to figure out the plate generation thing...
+- Added STEP files for the PCB too and organised the file tree<br><br>
+<img src="Pictures/FileTree3DM.png" width="50%">
