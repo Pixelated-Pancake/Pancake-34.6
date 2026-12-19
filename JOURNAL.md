@@ -16,7 +16,7 @@
 - [URL to QR Code converter](https://www.qrcode-monkey.com/) -- This has no watermark!
 - [How to Design Mechanical Keyboard Plates and Cases by Joe Scotto](https://www.youtube.com/watch?v=7azQkSu0m_U)
 - [Keyboard Layout Tool](https://www.keyboard-layout-editor.com/)
-- [Plate Generator](http://builder.swillkb.com/) 
+- [Plate Generator](https://kbplate.ai03.com/) -- Allows you to set tolerances!!
 
 ## 11 / 12 / 2026
 - Started this!! Created the schematic
@@ -123,3 +123,12 @@
 - I really need to figure out the plate generation thing...
 - Added STEP files for the PCB too and also organised the file tree<br><br>
 <img src="Pictures/FileTree3DM.png" width="50%">
+
+- Fixed the plate gen!
+- It's a new generator (the one on the Hackpad guide) and its SO MUCH BETTER OMG<br><br>
+<img src="Pictures/FixedPlateGen.png">
+
+- I thought I'd manually have to do it lol. It wasnt too bad as the ai03 plate generator let me allow for tolerances. It's currently set to allow 0.2mm of tolerance.
+- However, this does invite a new problem-
+- I need to edit the sketch to allow for the housing of the rotary encoder too and the sketch keeps magnifying / shrinking whenever I try to set dimensions, but its a huge step up so I'm excited to design the case soon.
+- I also gotta get to work on the keycaps too!
