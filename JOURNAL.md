@@ -154,6 +154,10 @@
 
 - I can't believe this is finally coming together after 10+ hours - The case is still far from finished, gotta make a hole for the EC11, and cover up the RPI Pico + Encoder section. But hey. It's something :>
 
+- I made some minor edits to the case, filleted the edges, and chamfered the bottom. Here's  cool STL preview of it :D (beware that the raw code for the stl file alone takes 17,000 lines, so dont try to uh i dunno copy and paste it anywhere-)
+
+- Today was a long day. I did 2h48m on this project. I'm gonna sleep. Goodnight!
+
 ```stl
 solid Case-V1
   facet normal 0.016189582645893097 0.9509299993515015 0.3089821934700012
