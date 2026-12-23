@@ -176,3 +176,19 @@
 - I gotta adjust some tolerances soon. I messed up the onshape assembly with this one (again)
 - Here's a cool pic of the case redesign so far, gotta change the colors of parts, obviously, but here it is <br><br>
 ![alt text](Pictures/CaseRedesign.png)
+
+
+## 23 / 12 / 2026
+- Made the keycaps and rotary encoder knob!! I used the hardware docs :p<br><br>
+![alt text](Pictures/Keycaps.png)<br>
+
+- It was fun! I used the linear pattern
+- Stuff made:
+    - 1u Keycaps (32x) -- 4 extra in case, prob gonna remove it soon
+    - 2u Keycaps (6x)
+    - Rotary Encoder Knob for EC11 (1x)
+
+- I think I'm done! just gotta like update the files on Github, get awesome pics by rendering this on blender, choose a color scheme, anddd yeah I'm golden.
+- Fixed KiCad project files (did a few modifications with silkscreen)
+- Check out [The 3D Models for the keycaps](<3D Models/Keycaps & Switches>)>
+- Need to change the colors lowkey- I kinda had them on the default color-
