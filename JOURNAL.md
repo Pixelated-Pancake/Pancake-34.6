@@ -192,3 +192,15 @@
 - Fixed KiCad project files (did a few modifications with silkscreen)
 - Check out [The 3D Models for the keycaps](<3D Models/Keycaps & Switches>)>
 - Need to change the colors lowkey- I kinda had them on the default color-
+- Mated the keycaps to the switches!<br><br>
+![Keyboard](Pictures/OnshapeRender.png)<br>
+
+- Aaaa the rotary encoder knob is off center but idk if I can fix that, that needs an entire PCB redesign :(
+- Soo that's something I'll have to work on in v2 maybe
+
+## 24 / 12 / 2026
+- Experimented with having an open case design to show off the RPI Pico / Orpheus Pico but decided against it cuz case sizing too weird for that
+- RENDERSS (I gotta take pics with better lighting and I got tips from a pro)<br><br>
+![Render](Pictures/Render1.png)<br>
+
+- Added .STEP files for the case (Hopefully I dont have to redo these later)
