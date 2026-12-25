@@ -1,12 +1,13 @@
-# Pancake V1
+![Render](Renders/ThumbnailRender.png)
 
 ## Project Information
 - **Total Time Tracked:**
-- **Cost:**
-- **Difficulty:**
-- **Version:**
+- **Cost:** $57.61 if you need to buy filament, or $41.61 if you have filament already
+- **Difficulty:** Moderate
+- **Version:** 1
 - **Notes:** 
     - Date format is in DD / MM / YYYY
+    - This is a 34.6% keyboard, next time I'll make something more conventional like a 75% one
 
 ## Resources I used
 - [Keeb](https://keeb.hackclub.com/)
