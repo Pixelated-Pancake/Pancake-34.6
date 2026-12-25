@@ -13,9 +13,11 @@ This is the layout that I used. It's a bit wierd but I kinda like it. For future
 
 ![Pic of keyboard layout on the website](../../Pictures/LayoutWebsite.png)<br>
 
-## Info:<br><br>
+# Info:<br><br>
 ![alt text](../../Pictures/3DModelFilePath.png)<br>
 This is how the 3D Model file tree looks like. I'll go over which part is which.
+<br>
+<b>Onshape Document link: https://cad.onshape.com/documents/efb867a6175439c00787a1b8/w/c8f68abb44463a8a6fe2b023/e/4395374be354affaad0776d8</b>
 <br>
 
 1. Firstly, Case-Left.step - This is the bigger part of the case that has indented rails on the sides to allow for the plate to slide through<br><br>
