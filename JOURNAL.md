@@ -1,4 +1,4 @@
-![Render](Renders/ThumbnailRender.png)
+![Thumbnail](<Renders and Diagrams/ThumbnailRender.png>)
 
 ## Project Information
 - **Total Time Tracked:**
@@ -205,3 +205,14 @@
 ![Render](Pictures/Render1.png)<br>
 
 - Added .STEP files for the case (Hopefully I dont have to redo these later)
+
+## 25 / 12 / 2026
+- GOT A REALLY COOL THUMBNAIL POSTER LOOK <br><br>
+![alt text](<Renders and Diagrams/ThumbnailRender.png>)<br>
+
+- This is gonna be at the top of the readme and journal :p
+- Finished the README
+- Added Fabricaiton files, Renders, and Diagrams.
+- Added a blank firmware folder with a main.py file in it for firmware (when I get the parts to make this)
+- I also got some renders which can be seen in the renders folder
+- On a side note, I finished all 10 days of [Advent](https://advent.hackclub.com/app/) yesterday! That means I GET A PINECILL YIPPEEEEEEEEEE THANKS ALY <3
