@@ -1,5 +1,9 @@
 ![Render](<Renders and Diagrams/ThumbnailRender.png>)
 
+<br>
+[![View PCB on KiCanvas](Pictures/PCBBadge.svg)](https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2FPixelated-Pancake%2FPancake-34.6%2Fblob%2Fmain%2FKiCad%2520Project%2520Files%2FPancake-V1.kicad_pro)
+<br>
+
 ## Project Information
 - This is a 34.6% keyboard (yes, a bit unconventional ik) with 34 keys.
 - It's controlled by a Raspberry Pi Pico (can be a Pico H or an Orpheus Pico too)
