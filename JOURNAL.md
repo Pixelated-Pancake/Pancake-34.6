@@ -221,6 +221,7 @@
 - Break cuz I was OOO for a few days cuz I had to go to an event
 - Added a BOM in a .csv format, deleted the old PDF version.
 - Ran a DRC, no errors - only silkscreen clip warnings
+- Re - uploaded gerbers and kicad project files cuz of some wonky ground plane generation :sob:
 
 <hr>
 
