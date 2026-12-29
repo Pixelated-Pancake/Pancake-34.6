@@ -12,7 +12,7 @@
 - Can be printed in any color(s) that you want! I went with a greyscale color scheme cuz I think it looks good
 - Features an EC11 Rotary Encoder that also clicks :)
 - Connects to a device with a Micro USB cable (that preferrably has the capability to transfer data)
-- Find the BOM [here](<Bill Of Materials.pdf>)!
+- Find the BOM [here](<BOM.csv>)!
 
 ## Tech Stack
 - KiCad 10.0 for the [Schematic](<Renders and Diagrams/Schematic.pdf>) and the [PCB](<Renders and Diagrams/PCB.pdf>) (PCB Shown is without the silkscreen)
@@ -23,7 +23,7 @@
 ## Fabrication and Assembly
 - Head over to the [Fabrication Folder](Fabrication) and download the [Gerbers.zip](Fabrication/Gerbers.zip) file.
 - Get the PCB manufactured at a website of your choosing - It costs roughly $20 (including delivery) from JLCPCB.
-- Buy all the necessary components, refer to the [BOM](<Bill Of Materials.pdf>) for parts
+- Buy all the necessary components, refer to the [BOM](<BOM.csv>) for parts
 - Solder on the diodes, MCU, and EC11. dont solder on the switches if you want this to be hot swappable.
 - Print the case, and refer to the [Case Readme](<3D Models/Case/Case-README.md>) for more info about the case 
 - Place the plate between the PCB and the switches!

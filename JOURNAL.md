@@ -216,3 +216,19 @@
 - Added a blank firmware folder with a main.py file in it for firmware (when I get the parts to make this)
 - I also got some renders which can be seen in the renders folder
 - On a side note, I finished all 10 days of [Advent](https://advent.hackclub.com/app/) yesterday! That means I GET A PINECILL YIPPEEEEEEEEEE THANKS ALY <3
+
+## 29 / 12 / 2026
+- Break cuz I was OOO for a few days cuz I had to go to an event
+- Added a BOM in a .csv format, deleted the old PDF version.
+- Ran a DRC, no errors - only silkscreen clip warnings
+
+<hr>
+
+# Notes for V2
+- Make sure it's a better layout (preferrably 75%)
+- Make keycaps have letters on it
+- USB C connectivity or wireless
+- OLED screen
+- Knob should be centered
+- Case design could be way better tbh - must be easier to assemble / take apart without being permanently attached
+- Maybe wireless connectivity?

@@ -1,0 +1,13 @@
+Pancake 34.6% Keyboard BOM,,,,,
+Serial Number,Name,Price (USD),Price (INR),Link,Notes
+1,PCB (JLCPCB),$19.69,"₹1,827.9",https://jlcpcb.com/ (Cant really link it),Shipping: E-POST
+2,Raspberry Pi Pico,$5.54,₹514,https://robu.in/product/raspberry-pi-pico-with-headers/,"This is the Pico H, both can be used"
+3,Switches (35 pack),$4.94,₹459,https://amzn.in/d/04Ngn1Gr,Random switches (anything works)
+4,EC11 Rotary Encoder,$0.66,₹61,https://robocraze.com/products/ec11-15mm-rotary-encoder-module,Delivery: $1
+5,3D Printed Case,$19.37,₹1798,"https://amzn.in/d/0ePsNWM4, https://amzn.in/d/03GX4iH7",Two filament colors (the entire 2kg isnt used)
+6,USB A - Micro USB cable,$1.39,₹129,https://amzn.in/d/06dzPaVa,Has to be a data transfer cable
+7,Foam (Better Sound),$2.68,₹249,https://amzn.in/d/01CgCCvD,Not necessary either but cool addon-
+8,Stabiliers (2U),$1.83,₹170,https://www.genesispc.in/products/durock-plate-mount-stabilizers-6-25u-4x2u-black?variant=43389442293813,"2 are needed, but there's one 6u stab included."
+9,1n4184 Diodes,$1.51,₹140,https://robocraze.com/products/1n4148-diode-pack-of-10?variant=40194274263193,You gotta by 4 of these 10 packs
+,,,,,
+Total:,,$57.61,₹5347.9,-,"If you have some extra filament, total = $41.61"
