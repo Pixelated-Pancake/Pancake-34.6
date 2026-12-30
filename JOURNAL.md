@@ -230,6 +230,7 @@
 
 ## 30 / 12 / 2026
 - Continued firmware building 
+- Added a printables page for 3D models 
 
 <hr>
 
