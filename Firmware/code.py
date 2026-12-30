@@ -27,6 +27,7 @@ keyboard.coord_mapping = [
 
 # 3. KEYMAP (34 Keys per layer)
 FN1 = KC.LT(1, KC.SPC)
+FN2 = KC.MT(KC.SPC, KC.LALT)
 
 keyboard.keymap = [
     # Layer 0: Base QWERTY
@@ -34,7 +35,7 @@ keyboard.keymap = [
         KC.Q,    KC.W,    KC.E,    KC.R,    KC.T,    KC.Y,    KC.U,    KC.I,    KC.BSPC,
         KC.CAPS,  KC.O,    KC.P,    KC.A,    KC.S,    KC.D,    KC.F,    KC.ENT,
         KC.LSFT, KC.G,    KC.H,    KC.J,    KC.K,    KC.L,    KC.Z,    KC.X,    KC.C,
-        KC.LCTL, KC.V, KC.B, KC.SPC,  FN1,     KC.N, KC.M, KC.WIN,
+        KC.LCTL, KC.V, KC.B, FN2,  FN1,     KC.N, KC.M, KC.LWIN,
     ],
     # Layer 1: Numbers & Symbols (Hold FN1)
     [
