@@ -222,6 +222,14 @@
 - Added a BOM in a .csv format, deleted the old PDF version.
 - Ran a DRC, no errors - only silkscreen clip warnings
 - Re - uploaded gerbers and kicad project files cuz of some wonky ground plane generation :sob:
+- Began to make the firmware, I'm following a youtube tutorial
+
+---
+## Shipped. Everything beyond this will be marked as an update and will be reshipped when I get the parts and build the firmware. Total time tracked until now: 19h 18m<br><br>
+---
+
+## 30 / 12 / 2026
+- Continued firmware building 
 
 <hr>
 

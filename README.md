@@ -2,7 +2,9 @@
 
 <br>
 
-[![View PCB on KiCanvas](Pictures/PCBBadge.svg)](https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2FPixelated-Pancake%2FPancake-34.6%2Fblob%2Fmain%2FKiCad%2520Project%2520Files%2FPancake-V1.kicad_pro)
+<a href="https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2FPixelated-Pancake%2FPancake-34.6%2Fblob%2Fmain%2FKiCad%2520Project%2520Files%2FPancake-V1.kicad_pro" target="_blank" rel="noopener noreferrer">
+  <img src="Pictures/PCBBadge.svg" alt="View PCB on KiCanvas">
+</a>
 <br>
 
 ## Project Information
