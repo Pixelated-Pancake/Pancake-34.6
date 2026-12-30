@@ -24,8 +24,11 @@
         </header>
 
         <div class="MainHeading">
+            
             <h1>
-                Pancake 34.6%
+                <a href="https://github.com/Pixelated-Pancake/Pancake-34.6" class="headinglink">
+                    Pancake 34.6%
+                </a>
             </h1>
         </div>
 
@@ -47,6 +50,9 @@
         <h2>
             Specs and Features
         </h2>
+        <p>Layout: Compact 34 Keys + 1 Clickable Rotary Encoder</p>
+        <p>Mechanical Hot Swappable Switches</p>
+        <p>Customizeable colors & keyboard layout</p>
 
 
         <script>
@@ -55,21 +61,19 @@
             const xray = box.querySelector('.layer-xray');
 
             box.onmousemove = (e) => {
+                const rect = base.getBoundingClientRect();
 
-            async function run(){
-            await delay(1200);
-            }
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
 
-
-            const rect = base.getBoundingClientRect();
-            xray.style.clipPath = `circle(200px at ${e.clientX - rect.left}px ${e.clientY - rect.top}px)`;
+                setTimeout(() => {
+                    xray.style.clipPath = `circle(200px at ${x}px ${y}px)`;
+                }, 50);
             };
-
-
 
             box.onmouseleave = () => {
             xray.style.clipPath = 'circle(0px at 0 0)';
-            };
+        };
         </script>
 
 
