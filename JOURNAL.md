@@ -2,12 +2,16 @@
 
 ## Project Information
 - **Total Time Tracked:**
+    - Ship 01: 19h18m. Click [here](https://github.com/Pixelated-Pancake/Pancake-34.6/commit/f1d783345209ee078972811feaf915ee107bbf01) for the last commit of this ship
+    - Ship 02: 
 - **Cost:** $57.61 if you need to buy filament, or $41.61 if you have filament already
 - **Difficulty:** Moderate
 - **Version:** 1
 - **Notes:** 
     - Date format is in DD / MM / YYYY
     - This is a 34.6% keyboard, next time I'll make something more conventional like a 75% one
+    - In this repo, I, for some reason, use the terms 'USB-C' and 'Micro USB' interchangeably. This board relies entirely on Micro USB **ONLY**, unless you decide to use an external adapter. In the case that an external adapter is used, ensure it has the capability to transfer data too.
+    - If you decide to use the Orpheus Pico for this, the connection used is a USB C cable and just take those terms as fit.
 
 ## Resources I used
 - [Keeb](https://keeb.hackclub.com/)
@@ -18,6 +22,7 @@
 - [How to Design Mechanical Keyboard Plates and Cases by Joe Scotto](https://www.youtube.com/watch?v=7azQkSu0m_U)
 - [Keyboard Layout Tool](https://www.keyboard-layout-editor.com/)
 - [Plate Generator](https://kbplate.ai03.com/) -- Allows you to set tolerances!!
+- [Firmware guide for the Rotary Encoder](https://www.youtube.com/watch?v=ILELVP0kFl8)
 
 ## 11 / 12 / 2026
 - Started this!! Created the schematic
@@ -215,7 +220,7 @@
 - Added Fabricaiton files, Renders, and Diagrams.
 - Added a blank firmware folder with a main.py file in it for firmware (when I get the parts to make this)
 - I also got some renders which can be seen in the renders folder
-- On a side note, I finished all 10 days of [Advent](https://advent.hackclub.com/app/) yesterday! That means I GET A PINECILL YIPPEEEEEEEEEE THANKS ALY <3
+- On a side note, I finished all 10 days of [Advent](https://advent.hackclub.com/app/) yesterday! That means I GET A PINECILL YIPPEEEEEEEEEE THANKS ALY AND ADVENT PPL <3
 
 ## 29 / 12 / 2026
 - Break cuz I was OOO for a few days cuz I had to go to an event
@@ -231,6 +236,8 @@
 ## 30 / 12 / 2026
 - Continued firmware building 
 - Added a printables page for 3D models 
+- Edited the PCB Render in the readme
+- Completed firmware for keys, gotta work on the one for the r_enc as well.
 
 <hr>
 

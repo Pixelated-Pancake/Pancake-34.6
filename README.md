@@ -55,6 +55,10 @@
 ## PCB
 ![PCB](<Renders and Diagrams/PCB-Render.png>)
 
+## Flashing Firmware
+- WIP, Check back later :>
+- My progress can be seen in the [code.py](Firmware/code.py) file in the Firmware folder!
+
 ## AI Disclosure
 - Literally nothing here was made with AI. The only thing I can think of is when I didnt know how to do stuff in Blender, (like change the lighting, etc) I asked ChatGPT (basic plan btw-)
 

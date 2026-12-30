@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Basic&family=Bebas+Neue&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" type="image/png" href="-PLACEHOLDER-">
+
+    </head>
+    <body>
+
+        <header>
+
+            <img src="../Website/Pictures/PhantomCollab.png" class="PhantomCollab">
+
+        </header>
+
+        <div class="MainHeading">
+            <h1>
+                Pancake 34.6%
+            </h1>
+        </div>
+
+        <div class="Subheading">
+            <h3>Version 1 of <a href="https://hackclub.enterprise.slack.com/team/U0BQTTC3L73" class="profilelink">Pancake's</a> Flagship Mechanical Keyboard!</h3>
+        </div>
+
+        <div class="xray-container" id="keyboardXray">
+
+            <img src="../Website/Pictures/keyboard-outer.png" alt="Mechanical Keyboard" class="layer-base">
+            
+
+            <img src="../Website/Pictures/keyboard-pcb.png" alt="Keyboard PCB" class="layer-xray">
+            <canvas id="xrayCanvas"></canvas>
+
+        </div>
+        <br>
+
+        <h2>
+            Specs and Features
+        </h2>
+
+
+        <script>
+            const box = document.getElementById('keyboardXray');
+            const base = box.querySelector('.layer-base');
+            const xray = box.querySelector('.layer-xray');
+
+            box.onmousemove = (e) => {
+
+            async function run(){
+            await delay(1200);
+            }
+
+
+            const rect = base.getBoundingClientRect();
+            xray.style.clipPath = `circle(200px at ${e.clientX - rect.left}px ${e.clientY - rect.top}px)`;
+            };
+
+
+
+            box.onmouseleave = () => {
+            xray.style.clipPath = 'circle(0px at 0 0)';
+            };
+        </script>
+
+
+    </body>
+
+</html>

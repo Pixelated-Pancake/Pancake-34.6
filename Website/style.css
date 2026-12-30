@@ -1,0 +1,65 @@
+
+body {
+    background-image: url('../Website/Pictures/BeigeBackground.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.profilelink {
+    text-decoration: none;
+    color: #41403c;
+}
+
+h3 {
+    color: #41403c;
+    font-size: 30px;
+    text-align: center;
+    font-family: 'poppins', sans-serif;
+}
+
+h1 {
+    font-size: 200px;
+    text-align: center;
+    font-family: 'bebas neue', sans-serif;
+    color: #41403c;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px
+}
+
+.PhantomCollab {
+    max-width: 250px;
+}
+
+.MainHeading {
+    transform: translateY(-50px)
+}
+
+.Subheading {
+    transform: translateY(-180px)
+    
+}
+
+.layer-base {
+    max-width: 1200px;
+    transform: translateX(750px);
+}
+
+.layer-xray {
+    width: 1200px;
+    transform: translateX(-445px);
+    margin-top: -15px;
+    clip-path: circle(0px at 0 0);
+    pointer-events: none;
+}
+
+.xray-container {
+    display: flex;
+    justify-content: center;
+    margin-top: -220px;
+}
