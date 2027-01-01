@@ -243,7 +243,7 @@
 - Made tiny changes to the website and fixed some bugs in the repo like I forgot a link over at [this](Pictures/Pictures-README.md) file
 
 ---
-## Shipped. Everything beyond this will be marked as an update and will be reshipped when I get the parts. Time tracked until this ship: 24h1m.
+## Shipped. Everything beyond this will be marked as an update and will be reshipped when I get the parts. Time tracked until this ship: 24h3m.
 
 
 <hr>
