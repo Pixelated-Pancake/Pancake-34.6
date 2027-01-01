@@ -3,9 +3,18 @@ from kmk.kmk_keyboard import KMKKeyboard
 from kmk.keys import KC
 from kmk.scanners import DiodeOrientation
 from kmk.modules.layers import Layers
+from kmk.modules.encoder import EncoderHandler
+from kmk.extensions.media_keys import MediaKeys
+from kmk.modules.holdtap import HoldTap
 
 keyboard = KMKKeyboard()
-keyboard.modules.append(Layers())
+
+layers = Layers()
+holdtap = HoldTap()
+encoder_handler = EncoderHandler()
+
+keyboard.modules = [layers, holdtap, encoder_handler]
+keyboard.extensions.append(MediaKeys())
 
 # 1. Pins, refer to the schematic. File path: Main/Renders and Diagrams/Schematic.png
 keyboard.col_pins = (
@@ -17,6 +26,10 @@ keyboard.row_pins = (
 )
 keyboard.diode_direction = DiodeOrientation.COL2ROW
 
+encoder_handler.pins = (
+    (board.GP26, board.GP27, board.GP28),
+)
+
 # 2. Matrix Map - 34 keys, also refer the schematic! - File path: Main/Renders and Diagrams/Schematic.png
 keyboard.coord_mapping = [
     0,  1,  2,  3,  4,  5,  6,  7,  8,
@@ -24,6 +37,8 @@ keyboard.coord_mapping = [
     18, 19, 20, 21, 22, 23, 24, 25, 26,
     27, 28, 29, 30, 31, 32, 33, 34,
 ]
+
+
 
 # 3. Key Function Variable things (idk exactly what this is called)
 FN1 = KC.LT(1, KC.SPC)
@@ -48,7 +63,14 @@ keyboard.keymap = [
     ]
 ]
 
+
 # 5. Rotary Encoder - Changes volume
+
+encoder_handler.map = [
+    ((KC.VOLD, KC.VOLU, KC.MUTE),),  # Layer 0: Volume Down, Volume Up, Mute
+    ((KC.VOLD, KC.VOLU, KC.MPLY),),  # Layer 1: Volume Down, Volume Up, Play/Pause
+]
+
 
 if __name__ == '__main__':
     keyboard.go()

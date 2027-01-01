@@ -34,6 +34,11 @@
 - For the letters on the keycaps, this is going to be a fully customiseable keyboard, so try to letter keycaps like [this](https://youtu.be/LfpXJm6gObY?si=taZv1V9SZtlAdp4x) - This is what I'm gonna do atleast. Soon, I'll make dual color 3D - Printable keycaps with letters, but that'll need you to manually switch colors mid print or use a multi filament system like an AMS
 - For any questions or suggestions, message me on [Slack](https://hackclub.enterprise.slack.com/team/U0BQTTC3L73) or [Discord](https://discord.com/users/1336282411390074922)! I'd love to hear what you think :)
 
+## Flashing Firmware
+- Follow a guide like [this](https://youtu.be/i43lZPAkA2c?si=AZf0uVc0ssx_Q_3q) to flash firmware onto the Raspberry Pi Pico
+- Check out the [Firmware folder](Firmware)! The firmware file is the [code.py](Firmware/code.py) file in the same folder.
+- I also added a .uf2 CircuitPython file for the RPI Pico too :>
+
 ## BOM
 
 | Part No. | Item | Price (USD) | Price (INR) | Notes |
@@ -55,10 +60,8 @@
 ## PCB
 ![PCB](<Renders and Diagrams/PCB-Render.png>)
 
-## Flashing Firmware
-- WIP, Check back later :>
-- My progress can be seen in the [code.py](Firmware/code.py) file in the Firmware folder!
-
 ## AI Disclosure
-- Literally nothing here was made with AI. The only thing I can think of is when I didnt know how to do stuff in Blender, (like change the lighting, etc) I asked ChatGPT (basic plan btw-)
+- AI was used to help me write the firmware as it was my first time. I commented along the way so it would be easier to refer back for future projects. 
+- KMK seems much easier than other stuff liek KMK, and I could not find an easy guide for KMK online either (it didnt work with the RP2040, was only compatible with a few ATMEGA chips)
+- Literally nothing else here was made with AI. The only thing I can think of is when I didnt know how to do stuff in Blender, (like change the lighting, etc) I asked ChatGPT (basic plan btw-)
 

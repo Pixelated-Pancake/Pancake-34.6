@@ -2,8 +2,8 @@
 
 ## Project Information
 - **Total Time Tracked:**
-    - Ship 01: 19h18m. Click [here](https://github.com/Pixelated-Pancake/Pancake-34.6/commit/f1d783345209ee078972811feaf915ee107bbf01) for the last commit of this ship
-    - Ship 02: 
+    - ~~Ship 01: 19h18m. Click [here](https://github.com/Pixelated-Pancake/Pancake-34.6/commit/f1d783345209ee078972811feaf915ee107bbf01) for the last commit of this ship~~ **UNSHIPPED**
+    - Ship 01: Click [here]() for the last commit of this ship.
 - **Cost:** $57.61 if you need to buy filament, or $41.61 if you have filament already
 - **Difficulty:** Moderate
 - **Version:** 1
@@ -229,9 +229,6 @@
 - Re - uploaded gerbers and kicad project files cuz of some wonky ground plane generation :sob:
 - Began to make the firmware, I'm following a youtube tutorial
 
----
-## Shipped. Everything beyond this will be marked as an update and will be reshipped when I get the parts and build the firmware. Total time tracked until now: 19h 18m<br><br>
----
 
 ## 30 / 12 / 2026
 - Continued firmware building 
@@ -239,6 +236,14 @@
 - Edited the PCB Render in the readme
 - Completed firmware for keys, gotta work on the one for the r_enc as well.
 - Started building a website for this lol!! I'm tryna make a cool thing where you reveal the pcb as you hover over the mouse. Check out the progress over at https://pancake-346-website-3lpj.vercel.app/
+
+## 01 / 01 / 2027
+- Finished writing the [firmware](Firmware/code.py) file. I didnt fully understand everything cuz it is my first time, but it honestly seemed fun ngl.
+- Made tiny changes to the website and fixed some bugs in the repo like I forgot a link over at [this](Pictures/Pictures-README.md) file
+
+---
+## Shipped. Everything beyond this will be marked as an update and will be reshipped when I get the parts. Time tracked until this ship: 
+
 
 <hr>
 
@@ -250,3 +255,4 @@
 - Knob should be centered
 - Case design could be way better tbh - must be easier to assemble / take apart without being permanently attached
 - Maybe wireless connectivity?
+- Better PCB mounting 
