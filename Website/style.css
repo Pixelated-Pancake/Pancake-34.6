@@ -92,8 +92,8 @@ header {
 
 .layer-xray {
     position: absolute;
-    top: 0;
-    left: 0;
+    top: -5px;
+    left: 10px;
     display: block;
     width: 100%;
     height: 100%;
@@ -109,4 +109,41 @@ header {
     width: 100%;
     height: 100%;
     pointer-events: none;
+}
+
+.gitlink {
+    font-size: 40px;
+    font-family: 'bebas neue';
+    text-decoration: none;
+    color: #41403c;
+    transition: transform 0.3s ease;
+}
+
+.gitlink:hover {
+    transform: scale(110%);
+}
+
+footer {
+    font-family: 'poppins', sans-serif;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.links{
+    display: flex;
+    justify-content: center;
+    gap: 40px
+}
+.case,
+.pcb {
+    max-width:500px;
+    max-height: 250px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.case:hover,
+.pcb:hover {
+    transform: scale(110%);
 }

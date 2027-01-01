@@ -238,6 +238,7 @@
 - Added a printables page for 3D models 
 - Edited the PCB Render in the readme
 - Completed firmware for keys, gotta work on the one for the r_enc as well.
+- Started building a website for this lol!! I'm tryna make a cool thing where you reveal the pcb as you hover over the mouse. Check out the progress over at https://pancake-346-website-3lpj.vercel.app/
 
 <hr>
 
