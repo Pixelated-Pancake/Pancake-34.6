@@ -3,7 +3,7 @@
 ## Project Information
 - **Total Time Tracked:**
     - ~~Ship 01: 19h18m. Click [here](https://github.com/Pixelated-Pancake/Pancake-34.6/commit/f1d783345209ee078972811feaf915ee107bbf01) for the last commit of this ship~~ **UNSHIPPED**
-    - Ship 01: 23h59m Click [here](https://github.com/Pixelated-Pancake/Pancake-34.6/commit/d54619e6b49e2e7044c85005f84250bcdcc9d608) for the last commit of this ship.
+    - Ship 01: 24h1m Click [here](https://github.com/Pixelated-Pancake/Pancake-34.6/commit/d54619e6b49e2e7044c85005f84250bcdcc9d608) for the last commit of this ship.
     - Ship 02:
 - **Cost:** $57.61 if you need to buy filament, or $41.61 if you have filament already
 - **Difficulty:** Moderate
@@ -243,7 +243,7 @@
 - Made tiny changes to the website and fixed some bugs in the repo like I forgot a link over at [this](Pictures/Pictures-README.md) file
 
 ---
-## Shipped. Everything beyond this will be marked as an update and will be reshipped when I get the parts. Time tracked until this ship: 23h59m.
+## Shipped. Everything beyond this will be marked as an update and will be reshipped when I get the parts. Time tracked until this ship: 24h1m.
 
 
 <hr>
